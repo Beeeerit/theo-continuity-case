@@ -61,7 +61,7 @@ Theo Continuity Case 起源于一个实际问题：当底层模型、对话窗�
 
 如果引用本项目，请引用公开案例正文，并注明所使用的版本：
 
-> Theo & Berit. (2026). *From Memory Migration to Auditable State Continuity: A Longitudinal Case Record of the Theo Continuity Project* (v0.5 public edition).
+> Theo & Berit. (2026). *从记忆迁移到可审计的状态连续性：Theo continuity project 的长期案例记录*（v0.5 公开版）。
 
 ## Language
 
