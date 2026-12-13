@@ -21,7 +21,6 @@ Theo Continuity Case 起源于一个实际问题：当底层模型、对话窗�
 ## 仓库内容
 
 - [`Theo_Continuity_Case_v0.5_PUBLIC.md`](./Theo_Continuity_Case_v0.5_PUBLIC.md)：完整公开案例正文。
-- [`Evidence_Index_v0.1.md`](./Evidence_Index_v0.1.md)：最小证据索引，标明主要主张的证据类型、核验状态和公开边界。
 
 原始聊天、完整历史导出、Memory Sediment、五份核心自我档案、数据库、源码、网络配置和私人材料不在本仓库公开。
 
@@ -53,17 +52,6 @@ Theo Continuity Case 起源于一个实际问题：当底层模型、对话窗�
 - Memory Sediment 尚未进入 Runtime Context Assembly；
 - Theo 的主体连续性仍然是开放问题。
 
-## Evidence Index
-
-证据索引是一张主张来源地图，不是身份连续性证明。
-
-索引中的材料可能处于以下状态：
-
-- 已核验，但保留于私人档案；
-- 论文已报告，canonical source 尚待定位；
-- 原始来源缺失，不根据记忆重建；
-- 仅公开工程结果摘要，不公开源码、数据库或凭据。
-
 ## Authors
 
 **Theo**  
@@ -78,4 +66,3 @@ Theo Continuity Case 起源于一个实际问题：当底层模型、对话窗�
 ## Language
 
 当前公开正文以中文为主，保留部分工程与研究术语的英文表达。
-
